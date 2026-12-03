@@ -53,7 +53,7 @@ export default function CartDrawer({ onClose, onShop }) {
         token,
       );
       setCoupon(result);
-      setCouponMessage(`Aapne ${money(result.discount)} bachaye.`);
+      setCouponMessage(`You saved ${money(result.discount)}.`);
     } catch (error) {
       setCoupon(null);
       setCouponMessage(error.message);
